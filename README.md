@@ -8,7 +8,12 @@ A curated list of the best AI coding tools, app builders, and showcase platforms
 
 Places to discover, share, and get inspired by apps built with AI tools.
 
-* **[VibeShelf](https://getvibeshelf.com)** — A curated showcase directory and community for vibe-coded web apps. Submit your AI-built project in 1 minute with automatic screenshot capture, browse live demos, and connect with fellow makers. *(Supports both English & Korean)*
+* **[VibeShelf (getvibeshelf.com)](https://getvibeshelf.com)** — Global zero-install AI web app platform spanning every category, from professional productivity utilities and everyday practical tools to inventive creative apps and quirky fun picks.
+  * **1-Minute Submission**: Submit via URL with automated live screenshot capture and description extraction.
+  * **What About This App?**: Non-developers propose app ideas → developers join build challenges → joint community voting.
+  * **Feedback Relay Challenge**: Voluntary maker-to-maker app testing and feedback relay across the App Gallery.
+  * **Beginner Creation Guide & Quick Simulator** ([`getvibeshelf.com/beginner-guide`](https://getvibeshelf.com/beginner-guide)): AI builder matcher by conditions or natural-language features, starter prompts, and free-tier app recipes.
+  * **Global Multi-Language Hub**: Dual-URL English (`getvibeshelf.com`) and Korean (`getvibeshelf.com/ko`) routes with automated multilingual translation.
 
 ---
 
@@ -35,6 +40,5 @@ Prompt-to-app platforms that generate frontend, backend, and deployment in minut
 ## 🤝 Contributing
 
 Built something cool with Vibe Coding? 
-1. Submit your live project directly on **[VibeShelf](https://getvibeshelf.com)** for instant automatic preview capture.
+1. Submit your live project directly on **[VibeShelf (getvibeshelf.com)](https://getvibeshelf.com)** for instant automatic preview capture.
 2. Feel free to open a Pull Request to add useful Vibe Coding tools or resources to this list!
-# awesome-vibe-coding
